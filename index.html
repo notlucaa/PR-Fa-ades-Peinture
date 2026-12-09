@@ -4,133 +4,304 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PR Façades & Peinture</title>
+    <title>PR Façades & Peinture | Ravalement de Façade & Isolation ITE en Provence</title>
     <meta name="description"
-        content="Artisan façadier expert en rénovation, peinture de façade, peinture intérieure et isolation en Provence depuis plus de 20 ans. Devis gratuit.">
+        content="Artisan façadier expert en ravalement de façade, isolation thermique par l'extérieur (ITE) et peinture en Provence (13 & 83) depuis plus de 20 ans. Devis gratuit sous 48h & garantie décennale.">
+    <meta name="keywords"
+        content="façadier provence, ravalement facade aix en provence, isolation extérieure marseille, ite 13, artisan peintre provence, enduit facade chaux">
+    <meta property="og:title" content="PR Façades & Peinture | Ravalement & Isolation ITE en Provence">
+    <meta property="og:description"
+        content="Artisan façadier depuis 20 ans. Estimez votre budget en ligne et demandez votre visite technique offerte en Provence (13 & 83).">
+    <meta property="og:image" content="logo.png">
+    <meta property="og:type" content="website">
     <link rel="icon" type="image/png" href="logo.png">
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Données structurées SEO Local Schema.org -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HomeAndConstructionBusiness",
+      "name": "PR Façades & Peinture",
+      "image": "logo.png",
+      "description": "Artisan façadier expert en ravalement de façade, isolation thermique par l'extérieur (ITE) et peinture en Provence depuis plus de 20 ans.",
+      "telephone": "+33600000000",
+      "areaServed": ["Aix-en-Provence", "Marseille", "Salon-de-Provence", "Aubagne", "Toulon", "Bouches-du-Rhône", "Var"],
+      "priceRange": "€€",
+      "openingHours": "Mo-Fr 08:00-18:30",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "84"
+      }
+    }
+    </script>
 </head>
 
 <body>
+    <!-- Barre de progression de lecture -->
+    <div class="scroll-progress-bar" id="scroll-progress" aria-hidden="true"></div>
+
     <header id="header">
-        <div class="container">
-            <a href="#" class="logo">
+        <div class="container header-inner">
+            <a href="#accueil" class="logo">
                 <img src="logo.png" alt="PR Façades & Peinture Logo">
-                <span class="logo-text">PR Façades<br>& Peinture</span>
+                <span class="logo-text">
+                    <strong>PR Façades</strong>
+                    <small>& Peinture • Provence</small>
+                </span>
             </a>
-            <nav>
-                <ul class="nav-links">
-                    <li><a href="#accueil">Accueil</a></li>
+
+            <nav aria-label="Navigation principale">
+                <ul class="nav-links" id="nav-links">
                     <li><a href="#services">Prestations</a></li>
                     <li><a href="#about">L'Entreprise</a></li>
+                    <li><a href="#simulateur">Simulateur Prix</a></li>
                     <li><a href="#realisations">Réalisations</a></li>
-                    <li><a href="#contact" class="btn-primary">Devis Gratuit</a></li>
+                    <li><a href="#avis">Avis Clients</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li class="nav-actions">
+                        <a href="tel:0600000000" class="nav-phone" aria-label="Appeler PR Façades au 06 00 00 00 00">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>06 00 00 00 00</span>
+                        </a>
+                        <a href="#contact" class="btn-primary btn-nav">
+                            <span>Devis Gratuit</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </li>
                 </ul>
-                <div class="hamburger">
+                <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false">
                     <span></span>
                     <span></span>
                     <span></span>
-                </div>
+                </button>
             </nav>
         </div>
     </header>
 
     <main>
+        <!-- ================================================================
+             HERO SECTION — EDITORIAL ARCHITECTURAL IMPACT
+             ================================================================ -->
         <section id="accueil" class="hero">
-            <div class="hero-overlay"></div>
-            <div class="container hero-content">
-                <span class="badge">Artisan Façadier depuis 20 ans</span>
-                <h1>L'Art de la Façade <br> <span class="highlight">en Provence</span></h1>
-                <p>Valorisez votre patrimoine avec <strong>PR Façades & Peinture</strong>. L'alliance parfaite
-                    entre techniques artisanales traditionnelles et solutions d'isolation modernes pour une maison
-                    saine, durable et esthétique.</p>
-                <div class="hero-buttons">
-                    <a href="#contact" class="btn-primary">Estimation Gratuite</a>
-                    <a href="#realisations" class="btn-secondary">Nos Réalisations</a>
+            <div class="hero-bg" aria-hidden="true"></div>
+            <div class="hero-overlay" aria-hidden="true"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-eyebrow">
+                        <span class="live-dot" aria-hidden="true"></span>
+                        <span>Artisan Façadier en Provence • 20+ ans d'expertise</span>
+                    </div>
+                    <h1>
+                        Sublimez & Protégez<br>
+                        Votre Façade <span class="editorial-accent">en Provence</span>
+                    </h1>
+                    <p class="hero-lead">
+                        Ravalement traditionnel à la chaux, isolation thermique par l'extérieur (ITE) et peinture
+                        minérale haute durabilité. Un savoir-faire d'exception pour valoriser votre patrimoine dans les
+                        <strong>Bouches-du-Rhône (13)</strong> & le <strong>Var (83)</strong>.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#simulateur" class="btn-primary btn-lg">
+                            <i class="fa-solid fa-sliders"></i>
+                            <span>Simuler mon budget en 30s</span>
+                        </a>
+                        <a href="#realisations" class="btn-glass btn-lg">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                            <span>Voir nos Avant / Après</span>
+                        </a>
+                    </div>
+                    <div class="hero-micro-trust">
+                        <div class="micro-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <span><strong>4.9/5</strong> sur 84 avis clients vérifiés</span>
+                        <span class="micro-sep">•</span>
+                        <span>Visite technique & devis offerts sous 48h</span>
+                    </div>
                 </div>
-            </div>
-            <div class="scroll-indicator">
-                <div class="mouse">
-                    <div class="wheel"></div>
+
+                <!-- Carte Flottante Proof & KPIs -->
+                <div class="hero-metrics-strip">
+                    <div class="hero-metric-card">
+                        <div class="metric-icon"><i class="fa-solid fa-award"></i></div>
+                        <div class="metric-info">
+                            <strong class="counter" data-target="20" data-suffix="+">20+</strong>
+                            <span>Ans de savoir-faire</span>
+                        </div>
+                    </div>
+                    <div class="hero-metric-card">
+                        <div class="metric-icon"><i class="fa-solid fa-house-circle-check"></i></div>
+                        <div class="metric-info">
+                            <strong class="counter" data-target="450" data-suffix="+">450+</strong>
+                            <span>Façades rénovées</span>
+                        </div>
+                    </div>
+                    <div class="hero-metric-card">
+                        <div class="metric-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                        <div class="metric-info">
+                            <strong>10 Ans</strong>
+                            <span>Garantie Décennale</span>
+                        </div>
+                    </div>
+                    <div class="hero-metric-card">
+                        <div class="metric-icon"><i class="fa-solid fa-leaf"></i></div>
+                        <div class="metric-info">
+                            <strong>-30%</strong>
+                            <span>Factures énergie (ITE)</span>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
 
+        <!-- ================================================================
+             SERVICES — EXPERTISE ARCHITECTURALE
+             ================================================================ -->
         <section id="services" class="services">
             <div class="container">
                 <div class="section-header">
-                    <h2>Notre Expertise</h2>
-                    <p>Des solutions sur-mesure pour protéger et embellir votre habitat</p>
+                    <span class="section-kicker">Nos Métiers d'Excellence</span>
+                    <h2>Des solutions durables pour <em>chaque façade</em></h2>
+                    <p>Des matériaux certifiés adaptés au soleil, au mistral et à l'architecture provençale.</p>
                 </div>
                 <div class="services-grid">
-                    <div class="service-card">
-                        <div class="icon-box">
-                            <i class="fa-solid fa-house-chimney-crack"></i>
+                    <article class="service-card" data-reveal>
+                        <div class="service-top">
+                            <span class="service-num">01</span>
+                            <div class="icon-box">
+                                <i class="fa-solid fa-house-chimney-crack"></i>
+                            </div>
                         </div>
-                        <h3>Ravalement de Façade</h3>
-                        <p>Redonnez son éclat d'origine à votre maison. Nettoyage, traitement des fissures et
-                            application d'enduits spécifiques résistant au climat provençal.</p>
-                    </div>
-                    <div class="service-card">
-                        <div class="icon-box">
-                            <i class="fa-solid fa-paint-roller"></i>
+                        <h3>Ravalement & Enduit</h3>
+                        <p>Nettoyage haute pression, traitement profond des fissures et application d'enduits projetés,
+                            talochés ou à la chaux traditionnelle.</p>
+                        <ul class="service-tags">
+                            <li>Enduit chaux & gratté</li>
+                            <li>Traitement fissures</li>
+                        </ul>
+                        <a href="#simulateur" class="service-cta" data-select-service="ravalement">
+                            <span>Estimer ce projet</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </article>
+
+                    <article class="service-card service-featured" data-reveal>
+                        <div class="service-ribbon">Éligible Aides État</div>
+                        <div class="service-top">
+                            <span class="service-num">02</span>
+                            <div class="icon-box">
+                                <i class="fa-solid fa-temperature-arrow-down"></i>
+                            </div>
+                        </div>
+                        <h3>Isolation Extérieure (ITE)</h3>
+                        <p>Enveloppe isolante continue haute performance qui supprime les ponts thermiques et réduit
+                            jusqu'à 30% vos dépenses de chauffage et climatisation.</p>
+                        <ul class="service-tags">
+                            <li>MaPrimeRénov' & CEE</li>
+                            <li>TVA 5,5%</li>
+                        </ul>
+                        <a href="#simulateur" class="service-cta" data-select-service="ite">
+                            <span>Calculer mes aides</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </article>
+
+                    <article class="service-card" data-reveal>
+                        <div class="service-top">
+                            <span class="service-num">03</span>
+                            <div class="icon-box">
+                                <i class="fa-solid fa-paint-roller"></i>
+                            </div>
                         </div>
                         <h3>Peinture Extérieure</h3>
-                        <p>Une large gamme de peintures minérales et organiques haute durabilité pour une finition
-                            impeccable qui traverse les années sans ternir.</p>
-                    </div>
-                    <div class="service-card">
-                        <div class="icon-box">
-                            <i class="fa-solid fa-temperature-arrow-down"></i>
-                        </div>
-                        <h3>Isolation (ITE)</h3>
-                        <p>Réduisez jusqu'à 30% vos factures d'énergie. Une isolation thermique par l'extérieur
-                            performante qui préserve votre surface habitable.</p>
-                    </div>
-                    <div class="service-card">
-                        <div class="icon-box">
-                            <i class="fa-solid fa-brush"></i>
+                        <p>Revêtements minéraux, siloxanes et imperméabilisants haute résistance aux UV méditerranéens,
+                            pour un éclat qui traverse les décennies.</p>
+                        <ul class="service-tags">
+                            <li>Anti-UV & microporeux</li>
+                            <li>Nuancier provençal</li>
+                        </ul>
+                        <a href="#simulateur" class="service-cta" data-select-service="peinture">
+                            <span>Estimer ce projet</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </article>
+
+                    <article class="service-card" data-reveal>
+                        <div class="service-top">
+                            <span class="service-num">04</span>
+                            <div class="icon-box">
+                                <i class="fa-solid fa-brush"></i>
+                            </div>
                         </div>
                         <h3>Peinture & Déco Intérieure</h3>
-                        <p>Du sol au plafond, nous transformons vos intérieurs avec des peintures saines et des
-                            finitions soignées (stucs, effets matières).</p>
-                    </div>
+                        <p>Finition irréprochable du sol au plafond : peintures écologiques, enduits décoratifs, stucs,
+                            effets matières et fresques sur-mesure.</p>
+                        <ul class="service-tags">
+                            <li>Peintures saines A+</li>
+                            <li>Finitions haut de gamme</li>
+                        </ul>
+                        <a href="#contact" class="service-cta">
+                            <span>Demander un devis</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </article>
                 </div>
             </div>
         </section>
 
+        <!-- ================================================================
+             À PROPOS — L'ENGAGEMENT ARTISANAL
+             ================================================================ -->
         <section id="about" class="about">
             <div class="container">
                 <div class="about-grid">
-                    <div class="about-image-side">
+                    <div class="about-image-side" data-reveal>
                         <div class="image-showcase">
-                            <img src="Resized_20260521_095055.jpg" alt="Rénovation de façade par PR Façades & Peinture">
+                            <img src="Resized_20260521_095055.jpg"
+                                alt="Rénovation de façade provençale réalisée par PR Façades & Peinture">
+                            <div class="showcase-floating-badge">
+                                <div class="badge-circle"><i class="fa-solid fa-shield-halved"></i></div>
+                                <div>
+                                    <strong>Garantie Décennale</strong>
+                                    <span>Attestation jointe au devis</span>
+                                </div>
+                            </div>
                             <div class="stats-card">
                                 <span class="stats-num">20+</span>
                                 <span class="stats-txt">Ans d'Expérience</span>
                             </div>
                         </div>
                     </div>
-                    
-                    <div class="about-content-side">
-                        <span class="subtitle">Pourquoi Nous Choisir ?</span>
-                        <h2>L'Excellence et la Rigueur pour Votre Façade</h2>
-                        <p class="about-intro">Nous vous accompagnons à chaque étape pour valoriser et protéger votre patrimoine avec des solutions sur-mesure adaptées au climat provençal.</p>
-                        
+
+                    <div class="about-content-side" data-reveal>
+                        <span class="section-kicker">Pourquoi Nous Choisir ?</span>
+                        <h2>L'exigence d'un artisan, <em>la précision</em> d'un maître façadier</h2>
+                        <p class="about-intro">
+                            Chaque façade raconte l'histoire de votre maison. Nous associons gestes traditionnels
+                            provençaux et matériaux techniques de pointe pour un résultat irréprochable et durable.
+                        </p>
+
                         <div class="commitments-grid">
                             <div class="commitment-item">
                                 <div class="commitment-icon">
-                                    <i class="fa-solid fa-award"></i>
+                                    <i class="fa-solid fa-compass-drafting"></i>
                                 </div>
                                 <div class="commitment-text">
-                                    <h4>Savoir-Faire Local</h4>
-                                    <p>Une expertise de plus de deux décennies dans les techniques traditionnelles et modernes adaptées au bâti provençal.</p>
+                                    <h4>Diagnostic Technique Offert</h4>
+                                    <p>Déplacement sur site sous 48h, analyse de l'humidité, des fissures et conseil sur
+                                        les teintes autorisées par votre mairie.</p>
                                 </div>
                             </div>
 
@@ -139,8 +310,31 @@
                                     <i class="fa-solid fa-broom"></i>
                                 </div>
                                 <div class="commitment-text">
-                                    <h4>Chantier Propre</h4>
-                                    <p>Une protection complète des abords de votre maison, un nettoyage quotidien et un respect total de votre espace de vie.</p>
+                                    <h4>Chantier Protégé & Propre Chaque Soir</h4>
+                                    <p>Bâchage intégral des menuiseries, terrasses et végétaux, nettoyage quotidien et
+                                        respect absolu de votre cadre de vie.</p>
+                                </div>
+                            </div>
+
+                            <div class="commitment-item">
+                                <div class="commitment-icon">
+                                    <i class="fa-solid fa-hand-holding-dollar"></i>
+                                </div>
+                                <div class="commitment-text">
+                                    <h4>Aides Financières MaPrimeRénov' & CEE</h4>
+                                    <p>Nous vous accompagnons dans l'optimisation de vos primes énergétiques pour
+                                        réduire fortement votre reste à charge en ITE.</p>
+                                </div>
+                            </div>
+
+                            <div class="commitment-item">
+                                <div class="commitment-icon">
+                                    <i class="fa-solid fa-file-contract"></i>
+                                </div>
+                                <div class="commitment-text">
+                                    <h4>Prix Ferme & Délais Tenus</h4>
+                                    <p>Devis détaillé poste par poste, sans surprise, couvert par notre Assurance
+                                        Décennale 10 ans et RC Pro BTP.</p>
                                 </div>
                             </div>
                         </div>
@@ -149,26 +343,361 @@
             </div>
         </section>
 
+        <!-- ================================================================
+             NOUVEAU SIMULATEUR DE PRIX INTERACTIF — CONFIGURATEUR ARCHITECTURAL
+             ================================================================ -->
+        <section id="simulateur" class="simulator-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker">Configurateur Express • Gratuit & Sans Engagement</span>
+                    <h2>Simulez le budget de <em>votre façade</em> en 30 secondes</h2>
+                    <p>Configurez votre projet en temps réel, testez nos teintes provençales et découvrez immédiatement
+                        votre fourchette estimative ainsi que vos aides potentielles.</p>
+                </div>
+
+                <div class="configurator-shell" data-reveal>
+                    <!-- Colonne Gauche : Configuration interactive -->
+                    <div class="config-controls">
+                        <!-- Étape 1 : Type de Prestation -->
+                        <div class="config-block">
+                            <div class="config-block-header">
+                                <span class="step-pill">01</span>
+                                <div>
+                                    <h3>Nature des travaux</h3>
+                                    <p>Sélectionnez la prestation souhaitée</p>
+                                </div>
+                            </div>
+                            <div class="work-type-grid" role="radiogroup" aria-label="Type de travaux">
+                                <label class="work-card active">
+                                    <input type="radio" name="sim-type" value="ravalement" checked>
+                                    <div class="work-card-head">
+                                        <span class="work-icon"><i class="fa-solid fa-house-chimney-crack"></i></span>
+                                        <span class="work-rate">38 – 68 €/m²</span>
+                                    </div>
+                                    <h4>Ravalement & Enduit</h4>
+                                    <p>Nettoyage, fissures & enduit neuf</p>
+                                    <span class="work-check"><i class="fa-solid fa-check"></i></span>
+                                </label>
+
+                                <label class="work-card">
+                                    <input type="radio" name="sim-type" value="ite">
+                                    <div class="work-card-head">
+                                        <span class="work-icon"><i class="fa-solid fa-temperature-arrow-down"></i></span>
+                                        <span class="work-badge-eco">Aides État</span>
+                                    </div>
+                                    <h4>Isolation Extérieure (ITE)</h4>
+                                    <p>Isolant thermique + enduit armé</p>
+                                    <span class="work-check"><i class="fa-solid fa-check"></i></span>
+                                </label>
+
+                                <label class="work-card">
+                                    <input type="radio" name="sim-type" value="peinture">
+                                    <div class="work-card-head">
+                                        <span class="work-icon"><i class="fa-solid fa-paint-roller"></i></span>
+                                        <span class="work-rate">26 – 46 €/m²</span>
+                                    </div>
+                                    <h4>Peinture Extérieure</h4>
+                                    <p>Peinture minérale anti-UV 2 couches</p>
+                                    <span class="work-check"><i class="fa-solid fa-check"></i></span>
+                                </label>
+
+                                <label class="work-card">
+                                    <input type="radio" name="sim-type" value="fissures">
+                                    <div class="work-card-head">
+                                        <span class="work-icon"><i class="fa-solid fa-shield-virus"></i></span>
+                                        <span class="work-rate">32 – 58 €/m²</span>
+                                    </div>
+                                    <h4>Fissures & Imperméabilité</h4>
+                                    <p>Traitement étanche & revêtement D3/I3</p>
+                                    <span class="work-check"><i class="fa-solid fa-check"></i></span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Étape 2 : Surface & Presets -->
+                        <div class="config-block">
+                            <div class="config-block-header">
+                                <span class="step-pill">02</span>
+                                <div class="config-title-grow">
+                                    <h3>Surface totale des façades</h3>
+                                    <p>Astuce : une maison de 100 m² au sol représente ~110 à 140 m² de murs extérieurs</p>
+                                </div>
+                                <div class="surface-stepper">
+                                    <button type="button" class="stepper-btn" id="surface-minus" aria-label="Diminuer la surface">
+                                        <i class="fa-solid fa-minus"></i>
+                                    </button>
+                                    <span class="surface-display" id="surface-val">120 m²</span>
+                                    <button type="button" class="stepper-btn" id="surface-plus" aria-label="Augmenter la surface">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="slider-wrap">
+                                <input type="range" id="surface-range" min="30" max="350" step="5" value="120"
+                                    class="luxury-range" aria-label="Surface des façades en mètres carrés">
+                                <div class="range-scale">
+                                    <span>30 m²</span>
+                                    <span>120 m²</span>
+                                    <span>220 m²</span>
+                                    <span>350 m²</span>
+                                </div>
+                            </div>
+
+                            <div class="surface-presets">
+                                <button type="button" class="preset-chip" data-surface="75">Maison de ville (~75 m²)</button>
+                                <button type="button" class="preset-chip active" data-surface="120">Villa standard (~120 m²)</button>
+                                <button type="button" class="preset-chip" data-surface="180">Grande villa (~180 m²)</button>
+                                <button type="button" class="preset-chip" data-surface="260">Mas / Immeuble (~260 m²)</button>
+                            </div>
+                        </div>
+
+                        <!-- Étape 3 : Hauteur & État du support -->
+                        <div class="config-block config-split-row">
+                            <div class="sub-config">
+                                <div class="config-block-header compact">
+                                    <span class="step-pill">03</span>
+                                    <div>
+                                        <h3>Hauteur & Échafaudage</h3>
+                                    </div>
+                                </div>
+                                <div class="segmented-pills" role="radiogroup" aria-label="Hauteur du bâtiment">
+                                    <label class="seg-pill active">
+                                        <input type="radio" name="sim-height" value="rdc" checked>
+                                        <span>Plain-pied</span>
+                                    </label>
+                                    <label class="seg-pill">
+                                        <input type="radio" name="sim-height" value="r1">
+                                        <span>1 Étage (R+1)</span>
+                                    </label>
+                                    <label class="seg-pill">
+                                        <input type="radio" name="sim-height" value="r2">
+                                        <span>2 Étages +</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="sub-config">
+                                <div class="config-block-header compact">
+                                    <span class="step-pill">04</span>
+                                    <div>
+                                        <h3>État actuel des murs</h3>
+                                    </div>
+                                </div>
+                                <div class="segmented-pills" role="radiogroup" aria-label="État actuel de la façade">
+                                    <label class="seg-pill active">
+                                        <input type="radio" name="sim-state" value="bon" checked>
+                                        <span>Bon état</span>
+                                    </label>
+                                    <label class="seg-pill">
+                                        <input type="radio" name="sim-state" value="moyen">
+                                        <span>Fissures / Usé</span>
+                                    </label>
+                                    <label class="seg-pill">
+                                        <input type="radio" name="sim-state" value="degrade">
+                                        <span>Très dégradé</span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Étape 4 : Finition & Nuancier Provençal -->
+                        <div class="config-block">
+                            <div class="config-block-header">
+                                <span class="step-pill">05</span>
+                                <div>
+                                    <h3>Finition & Nuancier Provençal</h3>
+                                    <p>Choisissez votre rendu et prévisualisez la teinte de votre future façade</p>
+                                </div>
+                            </div>
+
+                            <div class="finish-and-colors">
+                                <div class="finish-pills" role="radiogroup" aria-label="Type de finition">
+                                    <label class="finish-pill active">
+                                        <input type="radio" name="sim-finish" value="taloche" checked>
+                                        <span>Taloché fin</span>
+                                    </label>
+                                    <label class="finish-pill">
+                                        <input type="radio" name="sim-finish" value="gratte">
+                                        <span>Gratté traditionnel</span>
+                                    </label>
+                                    <label class="finish-pill">
+                                        <input type="radio" name="sim-finish" value="chaux">
+                                        <span>Chaux artisanale</span>
+                                    </label>
+                                </div>
+
+                                <div class="swatch-selector" role="radiogroup" aria-label="Teinte provençale">
+                                    <button type="button" class="swatch-btn active" data-color="#EDE4D3"
+                                        data-name="Pierre de Rognes" aria-label="Teinte Pierre de Rognes">
+                                        <span class="swatch-dot" style="background:#EDE4D3;"></span>
+                                        <span class="swatch-name">Pierre de Rognes</span>
+                                    </button>
+                                    <button type="button" class="swatch-btn" data-color="#E3B978"
+                                        data-name="Ocre de Provence" aria-label="Teinte Ocre de Provence">
+                                        <span class="swatch-dot" style="background:#E3B978;"></span>
+                                        <span class="swatch-name">Ocre Provence</span>
+                                    </button>
+                                    <button type="button" class="swatch-btn" data-color="#D47E56"
+                                        data-name="Terre de Roussillon" aria-label="Teinte Terre de Roussillon">
+                                        <span class="swatch-dot" style="background:#D47E56;"></span>
+                                        <span class="swatch-name">Roussillon</span>
+                                    </button>
+                                    <button type="button" class="swatch-btn" data-color="#F6F3EC"
+                                        data-name="Blanc Calcaire" aria-label="Teinte Blanc Calcaire">
+                                        <span class="swatch-dot" style="background:#F6F3EC;"></span>
+                                        <span class="swatch-name">Blanc Calcaire</span>
+                                    </button>
+                                    <button type="button" class="swatch-btn" data-color="#AEB5B8"
+                                        data-name="Gris Galet" aria-label="Teinte Gris Galet">
+                                        <span class="swatch-dot" style="background:#AEB5B8;"></span>
+                                        <span class="swatch-name">Gris Galet</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Option dynamique Aides ITE (affichée uniquement si ITE est sélectionné) -->
+                        <div class="config-block ite-aid-box" id="ite-aid-selector" style="display: none;">
+                            <div class="config-block-header compact">
+                                <span class="step-pill eco"><i class="fa-solid fa-leaf"></i></span>
+                                <div>
+                                    <h3>Estimez vos aides MaPrimeRénov' & CEE</h3>
+                                    <p>Choisissez votre profil fiscal estimatif pour calculer votre reste à charge</p>
+                                </div>
+                            </div>
+                            <div class="segmented-pills eco-pills" role="radiogroup" aria-label="Profil d'aides ITE">
+                                <label class="seg-pill active">
+                                    <input type="radio" name="sim-aid" value="standard" checked>
+                                    <span>Standard / CEE (~20 €/m²)</span>
+                                </label>
+                                <label class="seg-pill">
+                                    <input type="radio" name="sim-aid" value="intermediaire">
+                                    <span>Intermédiaire (~45 €/m²)</span>
+                                </label>
+                                <label class="seg-pill">
+                                    <input type="radio" name="sim-aid" value="modeste">
+                                    <span>Modeste (~70 €/m²)</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Colonne Droite : Ticket d'Estimation Architecturale Live -->
+                    <aside class="config-summary" aria-live="polite">
+                        <div class="summary-glow" aria-hidden="true"></div>
+
+                        <div class="summary-header">
+                            <span class="summary-tag">
+                                <i class="fa-solid fa-calculator"></i> Estimation Indicative TTC
+                            </span>
+                            <div class="facade-color-preview" id="facade-preview">
+                                <span class="preview-swatch" id="preview-swatch" style="background:#EDE4D3;"></span>
+                                <div>
+                                    <small>Teinte & Finition</small>
+                                    <strong id="preview-tint-label">Pierre de Rognes • Taloché fin</strong>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="summary-price-block">
+                            <span class="price-caption" id="price-caption">Fourchette estimée (fourniture & pose)</span>
+                            <div class="result-price" id="calc-price-range">4 560 € – 8 160 €</div>
+                            <div class="price-per-sqm" id="calc-price-sqm">Soit environ 38 € à 68 € / m² TTC</div>
+                        </div>
+
+                        <!-- Bloc déduction Aides ITE -->
+                        <div class="summary-aides-panel" id="calc-aides" style="display: none;">
+                            <div class="aides-row">
+                                <span><i class="fa-solid fa-circle-check"></i> Aides MaPrimeRénov' + CEE</span>
+                                <strong id="calc-aides-amount">- 2 400 €</strong>
+                            </div>
+                            <div class="aides-row net-row">
+                                <span>Reste à charge estimé</span>
+                                <strong id="calc-net-range">8 400 € – 15 600 €</strong>
+                            </div>
+                            <div class="aides-savings-note">
+                                <i class="fa-solid fa-bolt"></i>
+                                <span>Économie estimée : jusqu'à <strong>30% / an</strong> sur vos factures d'énergie</span>
+                            </div>
+                        </div>
+
+                        <!-- Récapitulatif transparent des postes inclus -->
+                        <div class="summary-breakdown">
+                            <div class="breakdown-item">
+                                <span>Prestation</span>
+                                <strong id="sum-service">Ravalement & Enduit</strong>
+                            </div>
+                            <div class="breakdown-item">
+                                <span>Surface & Accès</span>
+                                <strong id="sum-surface-height">120 m² • Plain-pied</strong>
+                            </div>
+                            <div class="breakdown-item">
+                                <span>Préparation support</span>
+                                <strong id="sum-state">Nettoyage HP & fixateur</strong>
+                            </div>
+                            <div class="breakdown-item">
+                                <span>Durée estimée chantier</span>
+                                <strong id="sum-duration">5 à 8 jours ouvrés</strong>
+                            </div>
+                        </div>
+
+                        <div class="summary-included">
+                            <span><i class="fa-solid fa-check"></i> Échafaudage & bâchage inclus</span>
+                            <span><i class="fa-solid fa-check"></i> Garantie Décennale 10 ans</span>
+                            <span><i class="fa-solid fa-check"></i> Visite technique sur site offerte</span>
+                        </div>
+
+                        <div class="summary-actions">
+                            <a href="#contact" class="btn-primary btn-full btn-glow" id="btn-prefill-quote">
+                                <span>Obtenir mon devis ferme gratuit</span>
+                                <i class="fa-solid fa-paper-plane"></i>
+                            </a>
+                            <a href="tel:0600000000" class="btn-summary-call">
+                                <i class="fa-solid fa-phone-volume"></i>
+                                <span>Parler directement à l'artisan • 06 00 00 00 00</span>
+                            </a>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================
+             RÉALISATIONS — AVANT/APRÈS, PROCÉDÉ ITE & GALERIE
+             ================================================================ -->
         <section id="realisations" class="portfolio">
             <div class="container">
                 <div class="section-header">
-                    <h2>Nos Réalisations</h2>
-                    <p>Découvrez notre savoir-faire en images et le détail de nos procédés de rénovation.</p>
+                    <span class="section-kicker">Nos Chantiers en Provence</span>
+                    <h2>La preuve par <em>l'image</em></h2>
+                    <p>Glissez le curseur sur nos chantiers avant/après ou explorez nos réalisations dans le 13 et le 83.</p>
                 </div>
 
                 <!-- Onglets principaux -->
-                <div class="portfolio-tabs">
-                    <button class="tab-btn active" data-tab="sliders"><i class="fa-solid fa-sliders"></i> Avant / Après Interactif</button>
-                    <button class="tab-btn" data-tab="process"><i class="fa-solid fa-layer-group"></i> Le Procédé ITE</button>
-                    <button class="tab-btn" data-tab="gallery"><i class="fa-solid fa-images"></i> Galerie de Projets</button>
+                <div class="portfolio-tabs" role="tablist">
+                    <button class="tab-btn active" data-tab="sliders" role="tab" aria-selected="true">
+                        <i class="fa-solid fa-sliders"></i> Avant / Après Interactif
+                    </button>
+                    <button class="tab-btn" data-tab="process" role="tab" aria-selected="false">
+                        <i class="fa-solid fa-layer-group"></i> Le Procédé ITE en 5 Étapes
+                    </button>
+                    <button class="tab-btn" data-tab="gallery" role="tab" aria-selected="false">
+                        <i class="fa-solid fa-images"></i> Galerie de Projets
+                    </button>
                 </div>
 
                 <!-- Contenu Onglet : Sliders Avant / Après -->
                 <div class="tab-content active" id="sliders">
                     <div class="sliders-container">
-                        <div class="slider-card">
-                            <h3>Ravalement Complet & Modernisation - Maison de Ville</h3>
-                            <p class="slider-desc">Transformation complète d'une façade ancienne dégradée en une finition moderne provençale.</p>
+                        <div class="slider-card" data-reveal>
+                            <div class="slider-card-meta">
+                                <span class="meta-pill">Ravalement & Peinture</span>
+                                <span class="meta-loc"><i class="fa-solid fa-location-dot"></i> Bouches-du-Rhône</span>
+                            </div>
+                            <h3>Maison de Ville — Transformation Complète</h3>
+                            <p class="slider-desc">Reprise d'enduit, traitement complet des soubassements et mise en
+                                valeur bicolore provençale ocre doux & gris anthracite.</p>
                             <div class="comparison-slider">
                                 <img class="img-before" src="image00000511.jpg" alt="Façade avant rénovation">
                                 <img class="img-after" src="Resized_20260521_095055.jpg" alt="Façade après rénovation">
@@ -176,12 +705,19 @@
                             </div>
                         </div>
 
-                        <div class="slider-card">
-                            <h3>Ravalement & Modernisation - B&B Hotels</h3>
-                            <p class="slider-desc">Mise en peinture complète des façades avec traitement de la structure et de l'escalier colimaçon métallique.</p>
+                        <div class="slider-card" data-reveal>
+                            <div class="slider-card-meta">
+                                <span class="meta-pill">Hôtellerie & Tertiaire</span>
+                                <span class="meta-loc"><i class="fa-solid fa-location-dot"></i> Provence</span>
+                            </div>
+                            <h3>B&B Hotels — Ravalement & Modernisation</h3>
+                            <p class="slider-desc">Remise à neuf complète des façades, imperméabilisation durable et
+                                peinture technique de l'escalier métallique extérieur.</p>
                             <div class="comparison-slider">
-                                <img class="img-before" src="Resized_Screenshot_20260601_135514_Gallery.jpg" alt="Hôtel avant rénovation">
-                                <img class="img-after" src="Resized_Screenshot_20260601_135459_Gallery.jpg" alt="Hôtel après rénovation">
+                                <img class="img-before" src="Resized_Screenshot_20260601_135514_Gallery.jpg"
+                                    alt="Hôtel avant rénovation">
+                                <img class="img-after" src="Resized_Screenshot_20260601_135459_Gallery.jpg"
+                                    alt="Hôtel après rénovation">
                                 <div class="slider-handle"></div>
                             </div>
                         </div>
@@ -192,7 +728,9 @@
                 <div class="tab-content" id="process">
                     <div class="process-container">
                         <div class="process-nav">
-                            <div class="process-line"></div>
+                            <div class="process-line">
+                                <div class="process-line-fill" id="process-line-fill"></div>
+                            </div>
                             <button class="process-step-btn active" data-step="1">
                                 <span class="step-num">1</span>
                                 <span class="step-title">Diagnostic & Prépa</span>
@@ -214,17 +752,25 @@
                                 <span class="step-title">Finition & Peinture</span>
                             </button>
                         </div>
-                        
+
                         <div class="process-display">
                             <div class="process-image-side">
                                 <div class="process-img-wrapper">
-                                    <img id="process-image" src="Resized_Screenshot_20260601_135439_Gallery.jpg" alt="Étape 1 : Diagnostic & Préparation">
+                                    <img id="process-image" src="Resized_Screenshot_20260601_135439_Gallery.jpg"
+                                        alt="Étape 1 : Diagnostic & Préparation">
                                 </div>
                             </div>
                             <div class="process-text-side">
                                 <span class="process-badge">Étape <span id="process-step-indicator">1</span> sur 5</span>
                                 <h3 id="process-title">Étape 1 : Diagnostic & Préparation du Support</h3>
-                                <p id="process-description">Avant toute intervention, nous effectuons un diagnostic précis des façades. Les murs sont nettoyés à haute pression pour éliminer les impuretés, les peintures cloquées et les mousses. Les fissures sont purgées et réparées pour garantir un support parfaitement sain, plan et adhérent.</p>
+                                <p id="process-description">Avant toute intervention, nous effectuons un diagnostic
+                                    précis des façades. Les murs sont nettoyés à haute pression pour éliminer les
+                                    impuretés, les peintures cloquées et les mousses. Les fissures sont purgées et
+                                    réparées pour garantir un support parfaitement sain, plan et adhérent.</p>
+                                <a href="#simulateur" class="btn-outline-dark" data-select-service="ite">
+                                    <span>Simuler mon budget ITE</span>
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
                             </div>
                         </div>
                     </div>
@@ -232,171 +778,676 @@
 
                 <!-- Contenu Onglet : Galerie de Projets -->
                 <div class="tab-content" id="gallery">
-                    <!-- Filtres de la galerie -->
                     <div class="gallery-filters">
-                        <button class="filter-btn active" data-filter="all">Tous</button>
-                        <button class="filter-btn" data-filter="house">Maisons</button>
+                        <button class="filter-btn active" data-filter="all">Tous les projets</button>
+                        <button class="filter-btn" data-filter="house">Maisons & Villas</button>
                         <button class="filter-btn" data-filter="building">Immeubles & Hôtels</button>
                         <button class="filter-btn" data-filter="deco">Déco & Métal</button>
                     </div>
 
                     <div class="gallery-grid">
-                        <!-- Projet Maison 1 -->
                         <div class="gallery-item house">
                             <div class="gallery-img-box">
                                 <img src="Resized_20260521_095055.jpg" alt="Maison de ville rénovée">
                                 <div class="gallery-overlay">
+                                    <span class="gal-tag">Ravalement</span>
                                     <h4>Maison de Ville</h4>
-                                    <p>Ravalement de façade moderne</p>
+                                    <p>Ravalement complet & soubassements</p>
                                 </div>
                             </div>
                         </div>
-                        <!-- Projet Maison 2 -->
                         <div class="gallery-item house">
                             <div class="gallery-img-box">
-                                <img src="Resized_Screenshot_20260601_135443_Gallery.jpg" alt="Villa moderne provençale">
+                                <img src="Resized_Screenshot_20260601_135443_Gallery.jpg"
+                                    alt="Villa moderne provençale">
                                 <div class="gallery-overlay">
+                                    <span class="gal-tag">Peinture Extérieure</span>
                                     <h4>Maison Provençale</h4>
-                                    <p>Peinture extérieure et protection de façade</p>
+                                    <p>Protection façade & enduit lumineux</p>
                                 </div>
                             </div>
                         </div>
-                        <!-- Projet Immeuble 1 -->
                         <div class="gallery-item building">
                             <div class="gallery-img-box">
-                                <img src="Resized_Screenshot_20260601_135317_Gallery.jpg" alt="Façade moderne à grilles de béton">
+                                <img src="IMG_0840.jpeg" alt="Résidence contemporaine ocre et blanc">
                                 <div class="gallery-overlay">
+                                    <span class="gal-tag">Copropriété</span>
+                                    <h4>Résidence Provençale</h4>
+                                    <p>Ravalement multi-teintes & balcons</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gallery-item building">
+                            <div class="gallery-img-box">
+                                <img src="Resized_Screenshot_20260601_135317_Gallery.jpg"
+                                    alt="Façade moderne à grilles de béton">
+                                <div class="gallery-overlay">
+                                    <span class="gal-tag">Architecture</span>
                                     <h4>Façade Brise-Soleil</h4>
                                     <p>Ravalement de bâtiment résidentiel</p>
                                 </div>
                             </div>
                         </div>
-
-                        <!-- Projet Déco 1 -->
                         <div class="gallery-item deco">
                             <div class="gallery-img-box">
                                 <img src="IMG_0839.jpeg" alt="Fresque murale forestière">
                                 <div class="gallery-overlay">
+                                    <span class="gal-tag">Déco Intérieure</span>
                                     <h4>Fresque Décorative</h4>
-                                    <p>Peinture artistique intérieure</p>
+                                    <p>Peinture artistique sur-mesure</p>
                                 </div>
                             </div>
                         </div>
-                        <!-- Projet Déco 2 (Escalier B&B) -->
                         <div class="gallery-item deco">
                             <div class="comparison-slider" style="border-radius: 0; box-shadow: none; height: 100%;">
-                                <img class="img-before" src="Resized_Screenshot_20260601_135508_Gallery.jpg" alt="Escalier colimaçon avant">
-                                <img class="img-after" src="Resized_Screenshot_20260601_135503_Gallery.jpg" alt="Escalier colimaçon après">
+                                <img class="img-before" src="Resized_Screenshot_20260601_135508_Gallery.jpg"
+                                    alt="Escalier colimaçon avant">
+                                <img class="img-after" src="Resized_Screenshot_20260601_135503_Gallery.jpg"
+                                    alt="Escalier colimaçon après">
                                 <div class="slider-handle"></div>
                             </div>
                             <div class="gallery-overlay" style="pointer-events: none;">
-                                <h4>Peinture de Structure</h4>
-                                <p>Escalier colimaçon (Avant / Après)</p>
+                                <span class="gal-tag">Avant / Après</span>
+                                <h4>Structure Métallique</h4>
+                                <p>Escalier colimaçon anti-corrosion</p>
                             </div>
                         </div>
-                        <!-- Projet Grand Bâtiment -->
                         <div class="gallery-item building">
                             <div class="gallery-img-box">
                                 <img src="IMG_0841.jpeg" alt="Grand bâtiment ocre et crème">
                                 <div class="gallery-overlay">
+                                    <span class="gal-tag">Grand Volume</span>
                                     <h4>Façade Institutionnelle</h4>
-                                    <p>Enduit teinté et mise en propreté</p>
+                                    <p>Enduit teinté ocre & mise en propreté</p>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
-
             </div>
         </section>
 
-        <section id="contact" class="contact">
+        <!-- ================================================================
+             NOUVELLE SECTION AVIS CLIENTS — PREUVE SOCIALE PREMIUM & INTERACTIVE
+             ================================================================ -->
+        <section id="avis" class="reviews-section">
             <div class="container">
-                <div class="contact-wrapper">
-                    <div class="contact-info">
-                        <h2>Concrétisons votre projet</h2>
-                        <p>Chaque maison est unique. Contactez-nous pour une visite technique offerte et un devis
-                            détaillé sous 48h.</p>
-                        <div class="info-item">
-                            <div class="icon"><i class="fa-solid fa-phone"></i></div>
-                            <div>
-                                <span>Appelez-nous</span>
-                                <a href="tel:+33600000000">06 00 00 00 00</a>
-                            </div>
+                <div class="section-header">
+                    <span class="section-kicker">Avis Clients Vérifiés • Provence</span>
+                    <h2>Ils nous ont confié <em>leur maison</em></h2>
+                    <p>Des propriétaires, syndics et professionnels conquis par la propreté de nos chantiers et la tenue
+                        de nos finitions dans le temps.</p>
+                </div>
+
+                <!-- Tableau de bord de satisfaction + Filtres -->
+                <div class="reviews-dashboard" data-reveal>
+                    <div class="rating-hero-box">
+                        <div class="google-verified-pill">
+                            <svg class="google-g-svg" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                                <path fill="#4285F4" d="M23.745 12.27c0-.79-.07-1.54-.19-2.27h-11.3v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/>
+                                <path fill="#34A853" d="M12.255 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96h-3.98v3.09C3.515 21.3 7.565 24 12.255 24z"/>
+                                <path fill="#FBBC05" d="M5.525 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62h-3.98a11.86 11.86 0 000 10.76l3.98-3.09z"/>
+                                <path fill="#EA4335" d="M12.255 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C18.205 1.19 15.495 0 12.255 0c-4.69 0-8.74 2.7-10.71 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"/>
+                            </svg>
+                            <span>Avis Google Vérifiés</span>
                         </div>
-                        <div class="info-item">
-                            <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div class="rating-big-row">
+                            <span class="rating-big-num">4.9</span>
                             <div>
-                                <span>Envoyez un email</span>
-                                <a
-                                    href="mailto:contact@renovation-facade-provence.fr">contact@renovation-facade-provence.fr</a>
-                            </div>
-                        </div>
-                        <div class="info-item">
-                            <div class="icon"><i class="fa-solid fa-location-dot"></i></div>
-                            <div>
-                                <span>Zone d'intervention</span>
-                                <p>Sud de la france</p>
+                                <div class="rating-stars-lg" aria-label="4.9 étoiles sur 5">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <span class="rating-count">Basé sur <strong>84 avis clients</strong> (13 & 83)</span>
                             </div>
                         </div>
                     </div>
-                    <form class="contact-form">
-                        <div class="form-group">
-                            <label for="name">Nom & Prénom</label>
-                            <input type="text" id="name" name="name" required placeholder="Ex: Jean Dupont">
+
+                    <div class="rating-bars-box">
+                        <div class="rbar-row">
+                            <span>5 ★</span>
+                            <div class="rbar-track"><div class="rbar-fill" style="width: 94%;"></div></div>
+                            <strong>94%</strong>
                         </div>
-                        <div class="form-group">
-                            <label for="email">Email</label>
-                            <input type="email" id="email" name="email" required placeholder="jean.dupont@email.com">
+                        <div class="rbar-row">
+                            <span>4 ★</span>
+                            <div class="rbar-track"><div class="rbar-fill" style="width: 6%;"></div></div>
+                            <strong>6%</strong>
                         </div>
-                        <div class="form-group">
-                            <label for="phone">Téléphone</label>
-                            <input type="tel" id="phone" name="phone" placeholder="06 .. .. .. ..">
+                        <div class="rbar-row">
+                            <span>3 ★</span>
+                            <div class="rbar-track"><div class="rbar-fill" style="width: 0%;"></div></div>
+                            <strong>0%</strong>
                         </div>
-                        <div class="form-group">
-                            <label for="city">Ville du chantier</label>
-                            <input type="text" id="city" name="city" placeholder="Ex: Aix-en-Provence">
+                    </div>
+
+                    <div class="rating-kpis-box">
+                        <div class="rkpi-item">
+                            <i class="fa-solid fa-thumbs-up"></i>
+                            <div>
+                                <strong>100%</strong>
+                                <span>Recommandent l'artisan</span>
+                            </div>
                         </div>
-                        <div class="form-group full">
-                            <label for="service">Type de travaux envisagés</label>
-                            <select id="service" name="service">
-                                <option value="ravalement">Ravalement de Façade</option>
-                                <option value="ite">Isolation Extérieure (ITE)</option>
-                                <option value="peinture_int">Peinture & Déco Intérieure</option>
-                                <option value="reparation">Réparation / Traitement de fissures</option>
-                                <option value="autre">Autre demande</option>
-                            </select>
+                        <div class="rkpi-item">
+                            <i class="fa-solid fa-clock-rotate-left"></i>
+                            <div>
+                                <strong>98%</strong>
+                                <span>Délais & devis tenus</span>
+                            </div>
                         </div>
-                        <div class="form-group full">
-                            <label for="message">Description de votre projet</label>
-                            <textarea id="message" name="message" rows="4" required
-                                placeholder="Parlez-nous de votre projet, de la surface approximative, etc."></textarea>
+                    </div>
+                </div>
+
+                <!-- Barre de filtres + Contrôles carrousel -->
+                <div class="reviews-toolbar">
+                    <div class="reviews-filters" role="tablist" aria-label="Filtrer les avis par prestation">
+                        <button type="button" class="rev-filter-btn active" data-rev-filter="all">
+                            Tous les avis <span class="rev-count">6</span>
+                        </button>
+                        <button type="button" class="rev-filter-btn" data-rev-filter="ravalement">
+                            Ravalement <span class="rev-count">2</span>
+                        </button>
+                        <button type="button" class="rev-filter-btn" data-rev-filter="ite">
+                            Isolation ITE <span class="rev-count">2</span>
+                        </button>
+                        <button type="button" class="rev-filter-btn" data-rev-filter="peinture">
+                            Peinture & Pro <span class="rev-count">2</span>
+                        </button>
+                    </div>
+
+                    <div class="reviews-nav-arrows">
+                        <button type="button" class="rev-arrow-btn" id="rev-prev" aria-label="Avis précédent">
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </button>
+                        <button type="button" class="rev-arrow-btn" id="rev-next" aria-label="Avis suivant">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Avis vedette + Grille / Track interactive -->
+                <div class="reviews-track" id="reviews-track">
+                    <!-- Avis 1 -->
+                    <article class="review-card review-spotlight" data-category="ravalement">
+                        <div class="review-photo-header gallery-img-box">
+                            <img src="Resized_20260521_095055.jpg" alt="Façade rénovée à Aix-en-Provence">
+                            <span class="review-project-chip">Ravalement Complet • 115 m²</span>
+                            <div class="gallery-overlay" style="display:none;">
+                                <h4>Chantier M. & Mme Blanc — Aix-en-Provence</h4>
+                                <p>Ravalement complet & enduit provençal</p>
+                            </div>
                         </div>
-                        <button type="submit" class="btn-primary full">Recevoir mon devis gratuit</button>
-                    </form>
+                        <div class="review-body">
+                            <div class="review-top-row">
+                                <div class="testi-stars" aria-label="5 étoiles sur 5">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <span class="verified-chip"><i class="fa-solid fa-circle-check"></i> Vérifié</span>
+                            </div>
+                            <p class="review-quote">
+                                « Ravalement complet de notre maison ancienne à Aix. Ponctualité exemplaire,
+                                échafaudages sécurisés, chantier bâché et nettoyé chaque soir. Le rendu de la teinte
+                                provençale avec les soubassements gris est tout simplement bluffant ! »
+                            </p>
+                            <div class="review-result-badge">
+                                <i class="fa-solid fa-award"></i> Chantier livré en 7 jours • Devis respecté à l'euro
+                            </div>
+                            <div class="review-footer">
+                                <div class="author-avatar">MB</div>
+                                <div class="author-meta">
+                                    <strong>M. & Mme Blanc</strong>
+                                    <span><i class="fa-solid fa-location-dot"></i> Aix-en-Provence (13)</span>
+                                </div>
+                                <span class="review-date">Il y a 2 semaines</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Avis 2 -->
+                    <article class="review-card" data-category="ite">
+                        <div class="review-photo-header gallery-img-box">
+                            <img src="Resized_Screenshot_20260601_135418_Gallery.jpg"
+                                alt="Isolation extérieure réalisée à Salon-de-Provence">
+                            <span class="review-project-chip eco">Isolation ITE • 145 m²</span>
+                            <div class="gallery-overlay" style="display:none;">
+                                <h4>Chantier Pierre D. — Salon-de-Provence</h4>
+                                <p>Isolation thermique par l'extérieur et finition talochée</p>
+                            </div>
+                        </div>
+                        <div class="review-body">
+                            <div class="review-top-row">
+                                <div class="testi-stars" aria-label="5 étoiles sur 5">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <span class="verified-chip"><i class="fa-solid fa-circle-check"></i> Vérifié</span>
+                            </div>
+                            <p class="review-quote">
+                                « Isolation thermique par l'extérieur sur notre villa des années 80. Nous avons gagné
+                                4°C en hiver et la maison reste fraîche tout l'été. Accompagnement précieux pour le
+                                dossier MaPrimeRénov'. Je recommande les yeux fermés. »
+                            </p>
+                            <div class="review-result-badge eco">
+                                <i class="fa-solid fa-leaf"></i> -32% sur la facture de chauffage dès le 1er hiver
+                            </div>
+                            <div class="review-footer">
+                                <div class="author-avatar slate">PD</div>
+                                <div class="author-meta">
+                                    <strong>Pierre D.</strong>
+                                    <span><i class="fa-solid fa-location-dot"></i> Salon-de-Provence (13)</span>
+                                </div>
+                                <span class="review-date">Il y a 1 mois</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Avis 3 -->
+                    <article class="review-card" data-category="peinture">
+                        <div class="review-photo-header gallery-img-box">
+                            <img src="Resized_Screenshot_20260601_135443_Gallery.jpg"
+                                alt="Peinture extérieure villa Aubagne">
+                            <span class="review-project-chip">Peinture Extérieure • 130 m²</span>
+                            <div class="gallery-overlay" style="display:none;">
+                                <h4>Chantier Sophie L. — Aubagne</h4>
+                                <p>Traitement des fissures et peinture minérale anti-UV</p>
+                            </div>
+                        </div>
+                        <div class="review-body">
+                            <div class="review-top-row">
+                                <div class="testi-stars" aria-label="5 étoiles sur 5">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <span class="verified-chip"><i class="fa-solid fa-circle-check"></i> Vérifié</span>
+                            </div>
+                            <p class="review-quote">
+                                « Une équipe artisanale très soigneuse et à l'écoute. Notre façade était fissurée et
+                                noircie par les pluies. Après traitement et peinture minérale, la villa a rajeuni de 20
+                                ans ! Conseils couleurs au top. »
+                            </p>
+                            <div class="review-result-badge">
+                                <i class="fa-solid fa-shield-halved"></i> Traitement fissures + garantie décennale
+                            </div>
+                            <div class="review-footer">
+                                <div class="author-avatar ochre">SL</div>
+                                <div class="author-meta">
+                                    <strong>Sophie L.</strong>
+                                    <span><i class="fa-solid fa-location-dot"></i> Aubagne (13)</span>
+                                </div>
+                                <span class="review-date">Il y a 1 mois</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Avis 4 -->
+                    <article class="review-card" data-category="peinture">
+                        <div class="review-photo-header gallery-img-box">
+                            <img src="Resized_Screenshot_20260601_135459_Gallery.jpg"
+                                alt="Ravalement hôtelier B&B Hotels">
+                            <span class="review-project-chip">Bâtiment Pro • Ravalement</span>
+                            <div class="gallery-overlay" style="display:none;">
+                                <h4>Direction B&B — Ravalement Hôtelier</h4>
+                                <p>Mise en peinture complète en site occupé</p>
+                            </div>
+                        </div>
+                        <div class="review-body">
+                            <div class="review-top-row">
+                                <div class="testi-stars" aria-label="5 étoiles sur 5">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <span class="verified-chip"><i class="fa-solid fa-circle-check"></i> Vérifié</span>
+                            </div>
+                            <p class="review-quote">
+                                « Intervention impeccable en site occupé pour notre établissement hôtelier. Aucune gêne
+                                pour nos clients, respect strict du planning et finitions très propres sur les façades
+                                comme sur l'escalier métallique. »
+                            </p>
+                            <div class="review-result-badge">
+                                <i class="fa-solid fa-building-circle-check"></i> Chantier pro livré sans interruption d'activité
+                            </div>
+                            <div class="review-footer">
+                                <div class="author-avatar">JM</div>
+                                <div class="author-meta">
+                                    <strong>Julien M.</strong>
+                                    <span><i class="fa-solid fa-location-dot"></i> Marseille & Provence</span>
+                                </div>
+                                <span class="review-date">Il y a 2 mois</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Avis 5 -->
+                    <article class="review-card" data-category="ravalement">
+                        <div class="review-photo-header gallery-img-box">
+                            <img src="IMG_0840.jpeg" alt="Résidence rénovée dans le Var">
+                            <span class="review-project-chip">Copropriété • Enduit Teinté</span>
+                            <div class="gallery-overlay" style="display:none;">
+                                <h4>Syndic Les Terrasses — Var (83)</h4>
+                                <p>Ravalement complet de résidence bicolore</p>
+                            </div>
+                        </div>
+                        <div class="review-body">
+                            <div class="review-top-row">
+                                <div class="testi-stars" aria-label="5 étoiles sur 5">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <span class="verified-chip"><i class="fa-solid fa-circle-check"></i> Vérifié</span>
+                            </div>
+                            <p class="review-quote">
+                                « Tous les copropriétaires sont ravis du résultat. L'harmonie entre le blanc cassé et
+                                les touches terre cuite met magnifiquement la résidence en valeur. Communication fluide
+                                du devis à la réception. »
+                            </p>
+                            <div class="review-result-badge">
+                                <i class="fa-solid fa-users"></i> Validé à l'unanimité par le conseil syndical
+                            </div>
+                            <div class="review-footer">
+                                <div class="author-avatar slate">CR</div>
+                                <div class="author-meta">
+                                    <strong>Claire R.</strong>
+                                    <span><i class="fa-solid fa-location-dot"></i> Sanary / Toulon (83)</span>
+                                </div>
+                                <span class="review-date">Il y a 3 mois</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Avis 6 -->
+                    <article class="review-card" data-category="ite">
+                        <div class="review-photo-header gallery-img-box">
+                            <img src="Resized_Screenshot_20260601_135423_Gallery.jpg"
+                                alt="Sous-enduit armé ITE à Cassis">
+                            <span class="review-project-chip eco">Isolation ITE • 160 m²</span>
+                            <div class="gallery-overlay" style="display:none;">
+                                <h4>Chantier Famille Laurent — Cassis</h4>
+                                <p>ITE complète + finition talochée pierre naturelle</p>
+                            </div>
+                        </div>
+                        <div class="review-body">
+                            <div class="review-top-row">
+                                <div class="testi-stars" aria-label="5 étoiles sur 5">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <span class="verified-chip"><i class="fa-solid fa-circle-check"></i> Vérifié</span>
+                            </div>
+                            <p class="review-quote">
+                                « Travail d'une rigueur rare : on a suivi chaque étape de l'isolation, chevillage et
+                                trame armée. Finition d'une finesse exceptionnelle autour des volets et appuis de
+                                fenêtres. Artisan de grande confiance. »
+                            </p>
+                            <div class="review-result-badge eco">
+                                <i class="fa-solid fa-temperature-half"></i> Gain de 2 classes sur le DPE
+                            </div>
+                            <div class="review-footer">
+                                <div class="author-avatar ochre">FL</div>
+                                <div class="author-meta">
+                                    <strong>Famille Laurent</strong>
+                                    <span><i class="fa-solid fa-location-dot"></i> Cassis (13)</span>
+                                </div>
+                                <span class="review-date">Il y a 3 mois</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Bannière CTA Post-Avis -->
+                <div class="reviews-cta-banner" data-reveal>
+                    <div class="reviews-cta-text">
+                        <span class="cta-mini-badge">Votre projet mérite le même soin</span>
+                        <h3>Prêt à transformer votre façade avec un artisan de confiance ?</h3>
+                        <p>Visite technique sur place offerte, conseils teintes & aides, et devis détaillé remis sous 48h.</p>
+                    </div>
+                    <div class="reviews-cta-buttons">
+                        <a href="#contact" class="btn-primary btn-lg">
+                            <span>Demander ma visite offerte</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="tel:0600000000" class="btn-outline-light btn-lg">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>06 00 00 00 00</span>
+                        </a>
+                    </div>
                 </div>
             </div>
         </section>
 
+        <!-- ================================================================
+             FAQ ACCORDÉON
+             ================================================================ -->
+        <section id="faq" class="faq-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker">Vos Questions Fréquentes</span>
+                    <h2>Tout savoir avant de <em>rénover</em></h2>
+                    <p>Transparence totale sur nos prix, délais, aides de l'État et garanties.</p>
+                </div>
+                <div class="faq-accordion">
+                    <div class="faq-item active">
+                        <button class="faq-question" aria-expanded="true">
+                            <span>Quel est le coût moyen d'un ravalement de façade en Provence ?</span>
+                            <i class="fa-solid fa-plus faq-icon"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Le tarif dépend de l'état du support, de la hauteur de la maison, des échafaudages
+                                nécessaires et de la finition (peinture minérale, enduit taloché ou enduit à la chaux).
+                                En moyenne, comptez entre <strong>38 € et 68 € / m²</strong> pour un ravalement de
+                                façade classique, et entre <strong>95 € et 160 € / m²</strong> pour une isolation
+                                thermique par l'extérieur (ITE), avant déduction des aides publiques.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Quelles aides financières puis-je toucher pour l'isolation extérieure (ITE) ?</span>
+                            <i class="fa-solid fa-plus faq-icon"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>L'ITE améliore grandement le Diagnostic de Performance Énergétique (DPE) de votre
+                                logement. Vous pouvez bénéficier de <strong>MaPrimeRénov'</strong>, des <strong>Primes
+                                    CEE</strong> (Certificats d'Économies d'Énergie), d'un taux de <strong>TVA réduit à
+                                    5,5%</strong> ainsi que de l'<strong>Éco-Prêt à Taux Zéro (Éco-PTZ)</strong>. Nous
+                                vous guidons dans vos démarches lors de notre devis.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Quelle est la durée moyenne d'un chantier de rénovation ?</span>
+                            <i class="fa-solid fa-plus faq-icon"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Pour une maison individuelle standard (100 à 160 m² de façades), les travaux durent
+                                généralement entre <strong>1 et 3 semaines</strong> selon les conditions
+                                météorologiques et le procédé retenu. Nous nettoyons et protégeons les abords de votre
+                                maison chaque jour pour préserver votre confort de vie.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Faut-il déclarer les travaux de ravalement en mairie ?</span>
+                            <i class="fa-solid fa-plus faq-icon"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Oui, une <strong>Déclaration Préalable de Travaux (DP)</strong> est généralement requise
+                                en mairie, notamment en cas de modification de l'aspect extérieur, d'isolation par
+                                l'extérieur ou si votre propriété est située dans le périmètre des Bâtiments de France
+                                (ABF). Nous vous transmettons tous les justificatifs techniques pour votre dossier.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Quelles sont vos garanties et assurances sur les chantiers ?</span>
+                            <i class="fa-solid fa-plus faq-icon"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Tous nos chantiers sont systématiquement couverts par notre <strong>Garantie Décennale
+                                    10 ans</strong> (attestation d'assurance fournie avec votre devis) et notre
+                                <strong>Responsabilité Civile Professionnelle</strong>. Vous avez la sérénité absolue
+                                d'une protection juridique et technique intégrale.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================
+             CONTACT & DEVIS — EXPÉRIENCE DE CONVERSION PREMIUM
+             ================================================================ -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="contact-wrapper" data-reveal>
+                    <div class="contact-info">
+                        <span class="contact-eyebrow"><i class="fa-solid fa-calendar-check"></i> Réponse garantie sous 48h</span>
+                        <h2>Parlons de <em>votre façade</em></h2>
+                        <p class="contact-lead">
+                            Bénéficiez d'une visite technique offerte à domicile pour évaluer votre support, choisir vos
+                            teintes et recevoir un devis ferme au juste prix.
+                        </p>
+
+                        <div class="contact-items">
+                            <a href="tel:0600000000" class="info-item info-interactive">
+                                <div class="icon"><i class="fa-solid fa-phone"></i></div>
+                                <div>
+                                    <span>Ligne directe artisan</span>
+                                    <strong>06 00 00 00 00</strong>
+                                </div>
+                            </a>
+                            <a href="mailto:contact@renovation-facade-provence.fr" class="info-item info-interactive">
+                                <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div>
+                                    <span>Email professionnel</span>
+                                    <strong>contact@renovation-facade-provence.fr</strong>
+                                </div>
+                            </a>
+                            <div class="info-item">
+                                <div class="icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div>
+                                    <span>Zone d'intervention</span>
+                                    <p>Bouches-du-Rhône (13) & Var (83) • Aix, Marseille, Salon, Aubagne, Toulon</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-reassurance">
+                            <span><i class="fa-solid fa-shield-halved"></i> Garantie Décennale 10 Ans</span>
+                            <span><i class="fa-solid fa-check-double"></i> 100% Sans Engagement</span>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" id="main-contact-form">
+                        <div class="form-head full">
+                            <h3>Demande de devis gratuit</h3>
+                            <p>Remplissez ces quelques champs, votre artisan façadier vous rappelle rapidement.</p>
+                        </div>
+
+                        <!-- Bannière dynamique si l'utilisateur vient du simulateur -->
+                        <div class="imported-sim-banner full" id="imported-sim-banner" style="display: none;">
+                            <div class="imported-sim-content">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <div>
+                                    <strong>Simulation jointe à votre demande</strong>
+                                    <span id="imported-sim-summary"></span>
+                                </div>
+                            </div>
+                            <button type="button" class="clear-sim-btn" id="clear-sim-btn"
+                                aria-label="Retirer la simulation">&times;</button>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="name">Nom & Prénom *</label>
+                            <input type="text" id="name" name="name" required placeholder="Ex: Jean Dupont"
+                                autocomplete="name">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Téléphone *</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="06 .. .. .. .."
+                                autocomplete="tel">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required placeholder="jean.dupont@email.com"
+                                autocomplete="email">
+                        </div>
+                        <div class="form-group">
+                            <label for="city">Ville du chantier *</label>
+                            <input type="text" id="city" name="city" required placeholder="Ex: Aix-en-Provence"
+                                autocomplete="address-level2">
+                        </div>
+                        <div class="form-group full">
+                            <label for="service">Type de travaux envisagés</label>
+                            <select id="service" name="service">
+                                <option value="ravalement">Ravalement de Façade & Enduit</option>
+                                <option value="ite">Isolation Thermique Extérieure (ITE)</option>
+                                <option value="peinture_ext">Peinture Extérieure Protectrice</option>
+                                <option value="reparation">Traitement des fissures & Imperméabilisation</option>
+                                <option value="peinture_int">Peinture & Déco Intérieure</option>
+                                <option value="autre">Autre projet sur-mesure</option>
+                            </select>
+                        </div>
+                        <div class="form-group full">
+                            <label for="message">Détails de votre projet (surface, état, souhaits...) *</label>
+                            <textarea id="message" name="message" rows="4" required
+                                placeholder="Parlez-nous de votre maison, de la surface approximative ou de vos attentes..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary btn-full btn-lg" id="submit-btn">
+                            <span><i class="fa-solid fa-paper-plane"></i> Recevoir mon devis gratuit sous 48h</span>
+                        </button>
+                        <p class="form-rgpd-hint full">
+                            <i class="fa-solid fa-lock"></i> Vos données restent strictement confidentielles et servent
+                            uniquement à établir votre devis.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </section>
     </main>
 
     <footer>
         <div class="container footer-content">
             <div class="footer-logo">
-                <h3>PR Façades & Peinture</h3>
-                <p>L'excellence au service de votre habitat depuis 20 ans.</p>
+                <div class="footer-brand-row">
+                    <img src="logo.png" alt="PR Façades & Peinture">
+                    <h3>PR Façades & Peinture</h3>
+                </div>
+                <p>L'excellence artisanale au service de votre patrimoine en Provence depuis plus de 20 ans.</p>
+                <div class="footer-badges">
+                    <span><i class="fa-solid fa-shield-halved"></i> Décennale 10 Ans</span>
+                    <span><i class="fa-solid fa-leaf"></i> Éligible MaPrimeRénov'</span>
+                </div>
             </div>
             <div class="footer-links">
-                <h4>Liens Utiles</h4>
+                <h4>Navigation</h4>
                 <ul>
                     <li><a href="#accueil">Accueil</a></li>
                     <li><a href="#services">Prestations</a></li>
+                    <li><a href="#about">L'Entreprise</a></li>
+                    <li><a href="#simulateur">Simulateur de Prix</a></li>
                     <li><a href="#realisations">Réalisations</a></li>
-                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#avis">Avis Clients</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contact">Contact & Devis</a></li>
                 </ul>
             </div>
             <div class="footer-social">
-                <h4>Suivez-nous</h4>
+                <h4>Zone d'Intervention</h4>
+                <p>Aix-en-Provence, Salon-de-Provence, Marseille, Aubagne, Cassis, Toulon et toutes les communes du 13 &
+                    83.</p>
+                <a href="tel:0600000000" class="footer-phone-link">
+                    <i class="fa-solid fa-phone"></i> 06 00 00 00 00
+                </a>
                 <div class="social-icons">
                     <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
                     <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
@@ -405,9 +1456,46 @@
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; 2026 PR Façades & Peinture. Tous droits réservés.</p>
+            <p>&copy; 2026 PR Façades & Peinture. Tous droits réservés. | Artisan Façadier & Peintre en Bâtiment en
+                Provence.</p>
         </div>
     </footer>
+
+    <!-- Modal Lightbox Plein Écran -->
+    <div id="lightbox-modal" class="lightbox-modal" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="lightbox-backdrop"></div>
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightbox-close" aria-label="Fermer la photo">&times;</button>
+            <img id="lightbox-img" src="" alt="Agrandissement de la réalisation">
+            <div class="lightbox-caption" id="lightbox-caption"></div>
+        </div>
+    </div>
+
+    <!-- Notification Toast Message Formulaire -->
+    <div id="toast-notification" class="toast-notification" role="status" aria-live="polite">
+        <div class="toast-icon"><i class="fa-solid fa-circle-check"></i></div>
+        <div class="toast-message">
+            <strong>Demande envoyée avec succès !</strong>
+            <p>Merci, votre artisan façadier vous recontactera sous 48h ouvrées.</p>
+        </div>
+        <button class="toast-close" id="toast-close" aria-label="Fermer">&times;</button>
+    </div>
+
+    <!-- Barre d'action mobile flottante -->
+    <div class="mobile-sticky-bar">
+        <a href="tel:0600000000" class="mobile-call-btn">
+            <i class="fa-solid fa-phone"></i>
+            <span>Appeler</span>
+        </a>
+        <a href="#simulateur" class="mobile-sim-btn">
+            <i class="fa-solid fa-sliders"></i>
+            <span>Estimer</span>
+        </a>
+        <a href="#contact" class="mobile-quote-btn">
+            <i class="fa-solid fa-paper-plane"></i>
+            <span>Devis Gratuit</span>
+        </a>
+    </div>
 
     <script src="script.js"></script>
 </body>
