@@ -189,38 +189,49 @@
                     <h2>Des solutions durables pour <em>chaque façade</em></h2>
                     <p>Des matériaux certifiés adaptés au soleil, au mistral et à l'architecture provençale.</p>
                 </div>
-                <div class="services-grid">
-                    <article class="service-card" data-reveal>
-                        <div class="service-top">
-                            <span class="service-num">01</span>
-                            <div class="icon-box">
-                                <i class="fa-solid fa-house-chimney-crack"></i>
+                <div class="services-bento">
+                    <!-- 01 : Carte Large Éditoriale avec Photo Façade -->
+                    <article class="service-card service-wide" data-reveal>
+                        <div class="service-wide-body">
+                            <div class="service-top">
+                                <span class="service-num">01</span>
+                                <div class="icon-box">
+                                    <i class="fa-solid fa-house-chimney-crack"></i>
+                                </div>
                             </div>
+                            <h3>Ravalement & Maçonnerie</h3>
+                            <p>Rénovation complète de façade, reprises de maçonnerie et gros œuvre, traitement profond
+                                des fissures et application d'enduits traditionnels, grattés ou talochés.</p>
+                            <ul class="service-tags">
+                                <li>Enduit & gros œuvre</li>
+                                <li>Maçonnerie façade</li>
+                                <li>Traitement fissures</li>
+                            </ul>
+                            <a href="#simulateur" class="service-cta" data-select-service="ravalement">
+                                <span>Estimer ce projet</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
                         </div>
-                        <h3>Ravalement & Maçonnerie</h3>
-                        <p>Rénovation complète de façade, reprises de maçonnerie et gros œuvre, traitement profond des
-                            fissures et application d'enduits traditionnels ou talochés.</p>
-                        <ul class="service-tags">
-                            <li>Enduit & gros œuvre</li>
-                            <li>Maçonnerie façade</li>
-                        </ul>
-                        <a href="#simulateur" class="service-cta" data-select-service="ravalement">
-                            <span>Estimer ce projet</span>
-                            <i class="fa-solid fa-arrow-right"></i>
-                        </a>
+                        <div class="service-media">
+                            <img src="Resized_20260521_095055.jpg" alt="Ravalement de façade provençale rénovée">
+                            <span class="service-media-tag">Enduit & Soubassement</span>
+                        </div>
                     </article>
 
-                    <article class="service-card service-featured" data-reveal>
-                        <div class="service-ribbon">Certifié RGE • Aides État</div>
+                    <!-- 02 : Carte Signature Sombre RGE / ITE -->
+                    <article class="service-card service-dark" data-reveal>
+                        <div class="service-dark-glow" aria-hidden="true"></div>
                         <div class="service-top">
                             <span class="service-num">02</span>
-                            <div class="icon-box">
-                                <i class="fa-solid fa-temperature-arrow-down"></i>
-                            </div>
+                            <span class="service-rge-pill"><i class="fa-solid fa-leaf"></i> Certifié RGE</span>
                         </div>
-                        <h3>Isolation Extérieure (ITE)</h3>
-                        <p>Enveloppe isolante continue haute performance qui supprime les ponts thermiques et réduit
-                            jusqu'à 30% vos dépenses de chauffage et climatisation.</p>
+                        <h3>Isolation Extérieure <em>(ITE)</em></h3>
+                        <p>Enveloppe isolante continue haute performance qui supprime les ponts thermiques tout en
+                            préservant votre surface habitable.</p>
+                        <div class="service-stat-highlight">
+                            <strong>-30%</strong>
+                            <span>sur vos factures de chauffage & climatisation</span>
+                        </div>
                         <ul class="service-tags">
                             <li>MaPrimeRénov' & CEE</li>
                             <li>TVA 5,5%</li>
@@ -231,7 +242,8 @@
                         </a>
                     </article>
 
-                    <article class="service-card" data-reveal>
+                    <!-- 03 : Carte Tactile Sable & Nuancier Provençal -->
+                    <article class="service-card service-palette" data-reveal>
                         <div class="service-top">
                             <span class="service-num">03</span>
                             <div class="icon-box">
@@ -239,11 +251,21 @@
                             </div>
                         </div>
                         <h3>Peinture Extérieure</h3>
-                        <p>Revêtements minéraux, siloxanes et imperméabilisants haute résistance aux UV méditerranéens,
-                            pour un éclat qui traverse les décennies.</p>
+                        <p>Revêtements minéraux, siloxanes et imperméabilisants haute résistance aux UV méditerranéens
+                            et au mistral, pour un éclat qui traverse les décennies.</p>
+                        <div class="mini-nuancier" aria-label="Aperçu du nuancier provençal">
+                            <span class="nuancier-label">Teintes provençales</span>
+                            <div class="nuancier-dots">
+                                <span style="background:#EDE4D3;" title="Pierre de Rognes"></span>
+                                <span style="background:#E3B978;" title="Ocre Provence"></span>
+                                <span style="background:#D47E56;" title="Terre de Roussillon"></span>
+                                <span style="background:#F6F3EC;" title="Blanc Calcaire"></span>
+                                <span style="background:#8E9AA0;" title="Gris Galet"></span>
+                            </div>
+                        </div>
                         <ul class="service-tags">
                             <li>Anti-UV & microporeux</li>
-                            <li>Nuancier provençal</li>
+                            <li>Imperméabilité D3 / I3</li>
                         </ul>
                         <a href="#simulateur" class="service-cta" data-select-service="peinture">
                             <span>Estimer ce projet</span>
@@ -251,24 +273,32 @@
                         </a>
                     </article>
 
-                    <article class="service-card" data-reveal>
-                        <div class="service-top">
-                            <span class="service-num">04</span>
-                            <div class="icon-box">
-                                <i class="fa-solid fa-brush"></i>
-                            </div>
+                    <!-- 04 : Carte Large Miroir avec Photo Déco Intérieure -->
+                    <article class="service-card service-wide service-wide-reverse" data-reveal>
+                        <div class="service-media">
+                            <img src="IMG_0839.jpeg" alt="Peinture décorative et fresque murale intérieure">
+                            <span class="service-media-tag">Finitions & Fresques</span>
                         </div>
-                        <h3>Peinture & Déco Intérieure</h3>
-                        <p>Finition irréprochable du sol au plafond : peintures écologiques, enduits décoratifs, stucs,
-                            effets matières et fresques sur-mesure.</p>
-                        <ul class="service-tags">
-                            <li>Peintures saines A+</li>
-                            <li>Finitions haut de gamme</li>
-                        </ul>
-                        <a href="#contact" class="service-cta">
-                            <span>Demander un devis</span>
-                            <i class="fa-solid fa-arrow-right"></i>
-                        </a>
+                        <div class="service-wide-body">
+                            <div class="service-top">
+                                <span class="service-num">04</span>
+                                <div class="icon-box">
+                                    <i class="fa-solid fa-brush"></i>
+                                </div>
+                            </div>
+                            <h3>Peinture & Déco Intérieure</h3>
+                            <p>Finitions irréprochables du sol au plafond : peintures saines sans odeur, enduits
+                                décoratifs, stucs, effets matières et créations murales sur-mesure.</p>
+                            <ul class="service-tags">
+                                <li>Peintures saines A+</li>
+                                <li>Stucs & effets matières</li>
+                                <li>Chantier protégé</li>
+                            </ul>
+                            <a href="#contact" class="service-cta">
+                                <span>Demander un devis</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
                     </article>
                 </div>
             </div>
